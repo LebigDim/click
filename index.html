@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Clicker </h1>
+
+    <div class="grid">
+        <div class="card stats">
+            <h2>Stats</h2>
+            <p><b>Score :</b> <span id="score">0</span></p>
+            <p><b>Coins :</b> <span id="coins">0</span></p>
+            <p><b>ClickPower :</b> <span id="clickPower">1</span></p>
+            <p><b>Multiplier :</b> <span id="multiplier">1</span></p>
+            <p><b>AutoIncome :</b> <span id="autoIncome">0</span> /s</p>
+            <p><b>Niveau :</b> <span id="level">1</span> — <b>XP :</b> <span id="xp">0</span> / <span
+                    id="xpNext">100</span></p>
+
+            <div id="ballArea">
+                <div id="ball" title="Clique-moi !"></div>
+            </div>
+
+            <div class="row">
+                <button id="btnStart">Start loop</button>
+                <button id="btnReset" style="background: #333; color: #fff; border-color: #666;">Reset Game</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Shop</h2>
+            <div id="shop"></div>
+
+            <h2>Log</h2>
+            <pre id="log"></pre>
+        </div>
+    </div>
+
+</body>
+
+</html>
